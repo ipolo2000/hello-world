@@ -8,4 +8,4 @@ A simple project to practise using Git and GitHub.
 
 ## Getting Started
 
-Clone the repo and explore the files. Contributons welcome!
+Clone the repo and explore the files. Contributions welcome!
